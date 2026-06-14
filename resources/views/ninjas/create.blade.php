@@ -1,0 +1,45 @@
+<x-layout>
+    <form action="{{ route('ninjas.store') }}" method="POST">
+        @csrf
+
+        <h2>Create a New Ninja</h2>
+
+        <!-- ninja Name -->
+        <label for="name">Ninja Name:</label>
+        <input type="text" id="name" name="name" value="{{ old('name') }}">
+
+        <!-- ninja Strength -->
+        <label for="skill">Ninja Skill (0-100):</label>
+        <input type="number" id="skill" name="skill" value="{{ old('skill') }}">
+
+        <!-- ninja Bio -->
+        <label for="bio">Biography:</label>
+        <textarea rows="5" id="bio" name="bio">{{ old('bio') }}</textarea>
+
+        <!-- select a dojo -->
+        <label for="dojo_id">Dojo:</label>
+        <select id="dojo_id" name="dojo_id">
+            <option value="" disabled selected>Select a dojo</option>
+            @foreach ($dojos as $dojo)
+                <option value="{{ $dojo->id }}" {{ $dojo->id == old('dojo_id') ? 'selected' : '' }}>
+                    {{ $dojo->name }}
+                </option>
+            @endforeach
+        </select>
+
+        <button type="submit" class="btn btn-danger mt-2">Create Ninja</button>
+
+        <!-- validation errors -->
+        @if ($errors->any())
+            <div class="alert alert-danger alert-dismissible fade show mt-4" role="alert">
+                <strong>Whoops!</strong> There were some problems with your input.
+                <ul class="mt-2 mb-0">
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        @endif
+    </form>
+</x-layout>

@@ -1,0 +1,130 @@
+body {
+  background-color: #f8f9fa;
+  color: #495057;
+  font-family:"Oswald", sans-serif !important;
+}
+
+h1 {
+  font-size: 1.75rem;
+  color: #dc3545;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1rem 0;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+ul {
+  margin: 2.5rem 0;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+/* Header */
+header {
+  background: white;
+  border-bottom: 1px solid #dee2e6;
+}
+
+header nav {
+  max-width: 992px;
+  margin: auto;
+  padding: 1rem 1.5rem;
+}
+
+header nav h1 {
+  margin-right: auto;
+}
+
+/* Form */
+form {
+  max-width: 540px;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0 1rem 0;
+  padding: 0.375rem 0.75rem;
+}
+
+/* Custom container */
+.custom-container {
+  max-width: 992px;
+  margin: auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Card */
+.custom-card {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Highlight */
+.highlight {
+  border-left: 4px solid #dc3545;
+  padding-left: 0.75rem;
+}
+
+/* Button */
+.btn-custom {
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.75rem;
+  background: #e9ecef;
+  border: none;
+}
+
+.btn-custom:hover {
+  background: #dc3545;
+  color: white;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #ffffff;
+}
+
+
+.pagination .page-item .page-link {
+    color: #dc3545; /* Text color */
+    background-color: #ffffff;
+}
+
+.pagination .page-item .page-link:hover {
+    background-color: #bb2d3b;
+    border-color: #bb2d3b;
+    color: #ffffff;
+}
+
+
+.pagination .page-link:focus {
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+    color: #dc3545;
+}
+
+.btn-custom:hover {
+  background: #dc3545;
+  color: white !important;
+}
+
+.nav-item .nav-link.btn-custom:hover {
+  color: #ffffff !important;
+}
